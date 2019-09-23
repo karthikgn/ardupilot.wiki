@@ -1,2 +1,1 @@
-hi.,
-am trying to create a new parameter in arducopter-3.4.6 firmware. That parameter will be added to pre-arm condition. How can i do this? Help me.....
+ 
